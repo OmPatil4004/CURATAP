@@ -1,0 +1,5 @@
+{
+  "name": "NFC Patient Login",
+  "description": "A secure and modern patient login system using NFC cards, with data validation against a simulated Firebase backend. Tap to log in.",
+  "requestFramePermissions": []
+}
